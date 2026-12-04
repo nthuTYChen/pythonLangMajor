@@ -84,10 +84,10 @@ neg_tokens = tokenizer(neg_comm)
 neg_tf = get_tf(neg_comm, neg_tokens)
 
 # Print the positive review's term-frequency dictionary.
-print(pos_tf)
+# print(pos_tf)
 
 # Print the negative review's term-frequency dictionary.
-print(neg_tf)
+# print(neg_tf)
 
 # Most of the tfs are similar because in the two sample strings each word type
 # appears only once.
